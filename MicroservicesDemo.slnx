@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="OrderService/OrderService.csproj" Id="5062e60e-2d80-488b-85c1-854878796570" />
   <Project Path="ProductService/ProductService.csproj" />
 </Solution>
