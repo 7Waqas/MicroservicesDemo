@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="ApiGateway/ApiGateway.csproj" Id="97468264-5fc1-4d13-91f8-daad9b39e3e3" />
   <Project Path="OrderService/OrderService.csproj" Id="5062e60e-2d80-488b-85c1-854878796570" />
   <Project Path="ProductService/ProductService.csproj" />
 </Solution>

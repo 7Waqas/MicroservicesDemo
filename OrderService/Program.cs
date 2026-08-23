@@ -1,6 +1,7 @@
 
 using Microsoft.EntityFrameworkCore;
 using OrderService.Data;
+using OrderService.Repositories;
 
 namespace OrderService
 {
@@ -19,6 +20,8 @@ namespace OrderService
             builder.Services.AddDbContext<OrderDbContext>(options =>
             options.UseSqlServer(builder.Configuration.GetConnectionString("OrderDb")));
 
+            //Register Repo
+            builder.Services.AddScoped<IOrderRepository, OrderRepository>();
 
             // Swagger 
             builder.Services.AddEndpointsApiExplorer();
